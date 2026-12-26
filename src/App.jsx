@@ -6,7 +6,6 @@ import DashboardHeader from "./components/DashboardHeader";
 import WeatherCard from "./components/WeatherCard";
 import WeatherDetails from "./components/WeatherDetails";
 import Forecast from "./components/Forecast";
-import RecentSearches from "./components/RecentSearches";
 import HourlyForecast from "./components/HourlyForecast";
 import WeatherChart from "./components/WeatherChart";
 import SunriseSunset from "./components/SunriseSunset";

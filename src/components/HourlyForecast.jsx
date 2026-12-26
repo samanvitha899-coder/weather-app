@@ -35,7 +35,7 @@ function HourlyForecast({ forecast }) {
       <h2>Hourly Forecast</h2>
 
       <div className="hourly-container">
-        {hourlyData.map((item, index) => (
+        {hourlyData.map((item) => (
           <div className="hourly-card" key={item.dt}>
             <p>
               {new Date(item.dt_txt).toLocaleTimeString("en-IN", {
