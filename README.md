@@ -2,26 +2,27 @@
 
 ## Project Overview
 
-SkyCast is a modern and responsive weather dashboard developed using React.js. It provides real-time weather information for different cities using the OpenWeatherMap API. The application features a clean, dark-themed interface that allows users to easily check current weather conditions and forecasts.
+SkyCast is a modern and responsive weather dashboard developed using React.js. It provides real-time weather information for different cities using the OpenWeatherMap API. The application features a clean, dark-themed interface that helps users easily check current weather conditions and forecasts.
 
 ## Project Objectives
 
-- Display real-time weather information for different cities.
-- Provide weather details through API integration.
-- Show weather conditions using dynamic icons.
+- Display real-time weather information.
+- Provide weather details for different cities.
+- Show weather conditions using icons.
+- Display hourly weather forecasts.
+- Maintain recent search history.
 - Develop a responsive and user-friendly interface.
-- Gain practical experience in React.js development.
 
-## Key Features
+## Features
 
-- City Search: Search for weather information by entering a city name.
-- Current Weather: Displays current temperature and weather conditions.
-- Weather Details: Shows humidity, wind speed, and other weather information.
-- Hourly Forecast: Displays upcoming hourly weather updates.
-- Weather Icons: Displays icons based on weather conditions.
-- Recent Searches: Provides access to previously searched cities.
-- Responsive Design: Offers a user-friendly dashboard for different screen sizes.
-- Dark Theme: Provides a clean and visually appealing interface.
+- **City Search:** Search for weather information by entering a city name.
+- **Current Weather:** View current temperature and weather conditions.
+- **Weather Details:** Display useful weather information.
+- **Weather Icons:** Visual representation of weather conditions.
+- **Hourly Forecast:** View upcoming hourly weather information.
+- **Recent Searches:** Access previously searched cities.
+- **Responsive Design:** User-friendly interface across different screen sizes.
+- **Dark Dashboard:** Modern dark-themed user interface.
 
 ## Technologies Used
 
@@ -33,92 +34,142 @@ SkyCast is a modern and responsive weather dashboard developed using React.js. I
 - Fetch API
 - Vite
 - Git and GitHub
-- Vercel
-
-## API Integration
-
-The project uses the OpenWeatherMap API to retrieve current weather information and forecast data. The Fetch API is used to send requests and dynamically display the retrieved weather information in the dashboard.
-
-API Website: https://openweathermap.org/api
 
 ## Project Structure
 
 ```text
 weather-app/
+│
 ├── public/
+│
+├── screenshots/
+│   ├── dashboard.png
+│   ├── recentsearch.png
+│   └── hourly.png
+│
 ├── src/
 │   ├── components/
-│   ├── services/
+│   │   ├── WeatherCard.jsx
+│   │   ├── HourlyForecast.jsx
+│   │   └── [Other component files]
+│   │
 │   ├── App.jsx
-│   ├── main.jsx
-│   └── index.css
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
 ├── .gitignore
 ├── index.html
 ├── package.json
 ├── package-lock.json
-└── vite.config.js
+├── vite.config.js
+└── README.md
 ```
+
+### Folder Description
+
+- **public:** Stores static assets.
+- **screenshots:** Contains project screenshots.
+- **src:** Contains the main React application code.
+- **components:** Contains reusable React components.
+- **App.jsx:** Main application component.
+- **App.css:** Application styling.
+- **index.css:** Global styling.
+- **main.jsx:** React application entry point.
+- **package.json:** Contains project dependencies and scripts.
+- **vite.config.js:** Vite configuration file.
+- **README.md:** Project documentation.
+
+## API Integration
+
+SkyCast uses the OpenWeatherMap API to retrieve real-time weather information.
+
+**API Provider:** https://openweathermap.org/api
+
+The Fetch API is used to send requests and retrieve weather data from the API.
+
+## Project Screenshots
+
+### 1. Main Weather Dashboard
+
+![SkyCast Dashboard](./screenshots/dashboard.png)
+
+### 2. Recent Searches
+
+![Recent Searches](./screenshots/recentsearch.png)
+
+### 3. Hourly Forecast
+
+![Hourly Forecast](./screenshots/hourly.png)
 
 ## Installation and Setup
 
-1. Clone the repository:
+Follow these steps to run the project locally.
 
-   git clone https://github.com/samanvitha899-coder/weather-app.git
+### Step 1: Clone the Repository
 
-2. Navigate to the project directory:
+```bash
+git clone https://github.com/samanvitha899-coder/weather-app.git
+```
 
-   cd weather-app
+### Step 2: Navigate to the Project Folder
 
-3. Install the required dependencies:
+```bash
+cd weather-app
+```
 
-   npm install
+### Step 3: Install Dependencies
 
-4. Create a .env.local file in the project root and add your API key:
+```bash
+npm install
+```
 
-   VITE_WEATHER_API_KEY=your_api_key
+### Step 4: Configure the API Key
 
-5. Start the development server:
+Create a `.env` file in the project root directory and add your OpenWeatherMap API key.
 
-   npm run dev
+```env
+VITE_WEATHER_API_KEY=your_api_key
+```
 
-6. Open the local URL displayed in the terminal.
+Replace `your_api_key` with your actual API key.
 
-Note: Do not upload your actual API key or .env.local file to GitHub.
+**Note:** Never upload your actual API key or `.env` file to GitHub.
 
-## Live Project
+### Step 5: Run the Application
 
-Live Demo: https://weather-app-tawny-five-81.vercel.app/
+```bash
+npm run dev
+```
 
-## GitHub Repository
+Open the local URL displayed in the terminal to access the application.
+
+## Project Links
+
+**GitHub Repository:**
 
 https://github.com/samanvitha899-coder/weather-app
 
+**Live Demo:**
+
+[View SkyCast Weather Dashboard](ADD_YOUR_VERCEL_URL_HERE)
+
 ## Learning Outcomes
 
-- Gained practical experience in React.js development.
-- Learned API integration using the Fetch API.
-- Improved frontend development and CSS styling skills.
-- Understood dynamic data handling.
-- Learned environment variable configuration.
-- Gained experience with GitHub version control.
-- Learned how to deploy a frontend application using Vercel.
+Through this project, I gained practical experience in:
+
+- Developing applications using React.js.
+- Working with APIs and fetching data.
+- Managing application state.
+- Designing responsive user interfaces.
+- Handling user input and search functionality.
+- Using Git and GitHub for version control.
+- Deploying React applications.
 
 ## Project Category
 
-Frontend Development - Weather Dashboard
+Frontend Web Development
 
 ## Conclusion
 
-SkyCast demonstrates the practical implementation of frontend development concepts using React.js and API integration. It provides an interactive and responsive platform for accessing weather information for different cities.
-
-Developing this project helped improve my programming skills and provided practical experience in building, managing, and deploying a web application.
-## Project Screenshots
-
-### Main Weather Dashboard
-![SkyCast Dashboard](react-app/screenshots/dashboard.png)
-
-### Recent Searches
-![Recent Searches](react-app/screenshots/recentsearch.png)
-
-### Hourly Forecast
-![Hourly Forecast](react-app/screenshots/hourly.png)
+SkyCast demonstrates the practical implementation of React.js and API integration through a responsive weather dashboard. This project helped me improve my frontend development skills and understand how real-time data can be fetched and displayed in a web application.
