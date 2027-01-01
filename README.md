@@ -138,7 +138,7 @@ https://github.com/samanvitha899-coder/weather-app
 
 **Live Demo:**
 
-[View SkyCast Weather Dashboard](ADD_YOUR_VERCEL_URL_HERE)
+[View SkyCast Weather Dashboard(https://weather-663lskbl5-sktcast-weather.vercel.app)
 
 ## Learning Outcomes
 
