@@ -115,10 +115,10 @@ Developing this project helped improve my programming skills and provided practi
 ## Project Screenshots
 
 ### Main Weather Dashboard
-![SkyCast Dashboard](screenshots/dashboard.png)
+![SkyCast Dashboard](react-app/screenshots/dashboard.png)
 
 ### Recent Searches
-![Recent Searches](screenshots/recentsearch.png)
+![Recent Searches](react-app/screenshots/recentsearch.png)
 
 ### Hourly Forecast
-![Hourly Forecast](screenshots/hourly.png)
+![Hourly Forecast](react-app/screenshots/hourly.png)
