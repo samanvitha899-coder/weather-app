@@ -88,20 +88,6 @@ SkyCast uses the OpenWeatherMap API to retrieve real-time weather information.
 
 The Fetch API is used to send requests and retrieve weather data from the API.
 
-## Project Screenshots
-
-### 1. Main Weather Dashboard
-
-![SkyCast Dashboard](./screenshots/dashboard.png)
-
-### 2. Recent Searches
-
-![Recent Searches](./screenshots/recentsearch.png)
-
-### 3. Hourly Forecast
-
-![Hourly Forecast](./screenshots/hourly.png)
-
 ## Installation and Setup
 
 Follow these steps to run the project locally.
