@@ -114,6 +114,11 @@ SkyCast demonstrates the practical implementation of frontend development concep
 Developing this project helped improve my programming skills and provided practical experience in building, managing, and deploying a web application.
 ## Project Screenshots
 
-### Main Dashboard
-
+### Main Weather Dashboard
 ![SkyCast Dashboard](screenshots/dashboard.png)
+
+### Recent Searches
+![Recent Searches](screenshots/recentsearch.png)
+
+### Hourly Forecast
+![Hourly Forecast](screenshots/hourly.png)
